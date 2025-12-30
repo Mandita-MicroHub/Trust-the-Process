@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Vision</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="year">2026</div>
+            <div class="title">SUCCESS</div>
+            <div class="subtitle">Trust The Process</div>
+        </div>
+
+        <div class="stats-row">
+            <div class="stat-card green">
+                <div class="stat-value" id="doing-count">0</div>
+                <div class="stat-label">Doing ✓</div>
+            </div>
+            <div class="stat-card red">
+                <div class="stat-value" id="not-doing-count">0</div>
+                <div class="stat-label">Not Doing ✗</div>
+            </div>
+            <div class="stat-card blue">
+                <div class="stat-value" id="progress-percent">0%</div>
+                <div class="stat-label">Progress</div>
+            </div>
+        </div>
+
+        <div class="section-title">✨ Good Habits (Do This)</div>
+        <div class="pillars" id="good-habits">
+            <div class="pillar" data-pillar="stay-happy" data-type="good">
+                <div class="pillar-content">
+                    <div class="icon">😊</div>
+                    <div class="pillar-text">Stay Happy</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="consistency" data-type="good">
+                <div class="pillar-content">
+                    <div class="icon">⚡</div>
+                    <div class="pillar-text">Consistency & Discipline</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="songs" data-type="good">
+                <div class="pillar-content">
+                    <div class="icon">🎵</div>
+                    <div class="pillar-text">Listen to Good Songs</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="respect" data-type="good">
+                <div class="pillar-content">
+                    <div class="icon">🙏</div>
+                    <div class="pillar-text">Respect Everyone</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="gods-plan" data-type="good">
+                <div class="pillar-content">
+                    <div class="icon">🎯</div>
+                    <div class="pillar-text">Trust God's Plan</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="workout" data-type="good">
+                <div class="pillar-content">
+                    <div class="icon">💪</div>
+                    <div class="pillar-text">Daily Workout</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="read-books" data-type="good">
+                <div class="pillar-content">
+                    <div class="icon">📚</div>
+                    <div class="pillar-text">Read Books</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="water" data-type="good">
+                <div class="pillar-content">
+                    <div class="icon">💧</div>
+                    <div class="pillar-text">Drink Water</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-title">🚫 Bad Habits (Avoid This)</div>
+        <div class="pillars" id="bad-habits">
+            <div class="pillar" data-pillar="insta-limit" data-type="bad">
+                <div class="pillar-content">
+                    <div class="icon">📵</div>
+                    <div class="pillar-text">Instagram only if necessary</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="remove-negative" data-type="bad">
+                <div class="pillar-content">
+                    <div class="icon">🚫</div>
+                    <div class="pillar-text">Remove Negative People</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="no-junk" data-type="bad">
+                <div class="pillar-content">
+                    <div class="icon">🍔</div>
+                    <div class="pillar-text">No Junk Food</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="no-phone-bed" data-type="bad">
+                <div class="pillar-content">
+                    <div class="icon">📱</div>
+                    <div class="pillar-text">No Phone in Bed</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="no-oversleep" data-type="bad">
+                <div class="pillar-content">
+                    <div class="icon">😴</div>
+                    <div class="pillar-text">No Oversleeping</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+
+            <div class="pillar" data-pillar="no-excuses" data-type="bad">
+                <div class="pillar-content">
+                    <div class="icon">🙅</div>
+                    <div class="pillar-text">No Excuses</div>
+                </div>
+                <div class="toggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-label">
+                <span class="progress-text">Overall Success Rate</span>
+                <span class="progress-value" id="main-progress">0%</span>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" id="main-progress-fill" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <button class="reset-btn" onclick="resetAll()">Reset All Progress</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
